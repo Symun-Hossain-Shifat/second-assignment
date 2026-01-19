@@ -388,5 +388,17 @@ background-size: 100% 100%;
      
    
 }
+.choose-head{
+    animation: moveLeftToRight 10s linear infinite ;
+}
+@keyframes moveLeftToRight {
+   0%{
+    transform: translateX(0%);
+   }
+   
+   100%{
+    transform: translateX(0%);
+   }
+}
     
 }
