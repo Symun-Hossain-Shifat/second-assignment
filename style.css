@@ -47,6 +47,10 @@
     align-content: center;
     background-repeat: no-repeat;
     background-position: center;
+    background-size: cover;
+    margin-top: 0px;
+    
+   
    
 }
 .hero-img{
@@ -54,7 +58,7 @@
     /* margin-bottom: 100px; */
      padding: 150px;
  background-image:url(assets/hero-circle.png) ;
-
+ margin-top: -50px;
  background-position: center;
  background-repeat: no-repeat;
 }
@@ -85,6 +89,20 @@ display: flex;
 .button-two:hover{
     color: white;
 }
+.about-head{
+    margin-top: 50px;
+}
+.about-text-container , .number-container{
+    max-width: 70%;
+    margin: 50px auto;
+}
+.about-text-container{
+    padding-bottom: 50px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.034);
+}
+.about-text-container p{
+    margin-top: 30px;
+}
 
 
 
@@ -114,5 +132,21 @@ display: flex;
     .nav-head img{
         display:inline;
     }
+    .about{
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+    .number-container{
+        display: flex;
+        margin: 0px auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+   
+    }
+    .number-container div{
+        flex-basis: 40%;
+        margin-top: 50px;
+    }
+    
     
 }
