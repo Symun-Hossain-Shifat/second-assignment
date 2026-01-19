@@ -146,6 +146,106 @@ display: flex;
 .grid-container div h2 , p{
     margin-top: 10px;
 }
+.feature{
+    padding-top: 100px;
+}
+.card-container{
+    max-width: 70%;
+    margin: 50px auto; 
+    
+     
+}
+.card-container div{
+
+ border-radius: 5%;
+ max-height: 600px;
+ padding-bottom: 15px;
+}
+.firstbox{
+ background-color: rgba(145, 0, 248, 0.178);
+}
+.card-container iframe{
+   border-top-left-radius: 5%;
+   border-top-right-radius: 5%;
+  
+}
+.card-container div h2 , p ,div {
+    margin-left: 15px;
+}
+.icon-container{
+    border: none;
+   
+    padding: 2px;
+/* background-color: rgba(145, 0, 248, 0.178); */
+align-items: center;
+}
+.icon-container img{
+    width: 20px; 
+    height: 20px;
+    margin: 0;
+    padding: 0;
+  
+}
+.host{
+    margin-top: 100px;
+}
+.host-text{
+   max-width: 70%;
+    margin: 50px auto;  
+    background-color: rgba(145, 0, 248, 0.178);
+    border-radius: 20px;
+    padding: 20px;
+    align-items: center;
+}
+.text-container h2{
+    margin-left: 15px;
+}
+.icon{
+    margin-top: 15px;
+    max-width: 32%;
+   
+}
+.icon img{
+    max-width: 100%; 
+    max-height: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.767);
+    padding: 10px;
+    border-radius: 50%;
+}
+footer{
+    background-image:url(assets/footer-bg.png) ;
+    padding: 120px 0px;
+    background-repeat: no-repeat;
+    background-position: center;
+    align-items: center;
+    background-size: cover;
+    justify-content: center;
+}
+/* footer h1{
+    margin-top: 20px;
+} */
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,0.5fr);
+      max-width: 50%;
+      justify-content: space-around;
+    margin: 10px auto;  
+    justify-content: center;
+}
+.footer-container div{
+    align-items: center;
+    justify-content: center;
+}
+.footer-container img{
+    width: 15px;
+    height: 15px;
+    margin-top: 10px;
+}
+.last{
+    margin-top: 50px;
+    color: rgba(255, 255, 255, 0.514);
+}
+
 
 
 
@@ -218,5 +318,38 @@ display: flex;
     
      padding: 20px;
 } 
+.card-container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.host-text{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    
+}
+.text-container{
+    text-align: center;
+}
+.icon{
+    margin: 10px auto;
+    max-width: 70%;
+    text-align: center;
+    /* border: #00FF88 2px solid; */
+}
+footer{
+    background-image: url(assets/footer-bg.png);
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+      max-width: 60%;
+     
+     
+   
+}
     
 }
