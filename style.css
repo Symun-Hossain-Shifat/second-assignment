@@ -23,6 +23,16 @@
     -webkit-background-clip: text ;
     -webkit-text-fill-color:transparent;
 }
+.new{
+    background-color: #00ff88da;
+    padding: 10px 15px;
+    border-radius: 20px;
+   position: absolute;
+  margin-top: 50px;
+  margin-left: 280px;
+ 
+  
+}
 .nav-container{
     margin-top: 30px;
     padding-bottom: 30px;
@@ -114,7 +124,7 @@ display: flex;
  max-width: 70%;
     margin: 50px auto;
     grid-template-columns: repeat(3,1fr);
-    grid-template-rows: repeat(3,250px);
+    grid-template-rows: repeat(3,1frpx);
 }
 .box1{
     grid-column: span 1;
@@ -213,17 +223,16 @@ align-items: center;
     border-radius: 50%;
 }
 footer{
-    background-image:url(assets/footer-bg.png) ;
-    padding: 120px 0px;
-    background-repeat: no-repeat;
-    background-position: center;
-    align-items: center;
-    background-size: cover;
-    justify-content: center;
+   background-image:url(assets/footer-bg.png) ; 
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   padding: 101px 0px;
+   max-width: 100%;
 }
-/* footer h1{
+footer h1{
     margin-top: 20px;
-} */
+}
 .footer-container{
     display: grid;
     grid-template-columns: repeat(4,0.5fr);
@@ -235,6 +244,7 @@ footer{
 .footer-container div{
     align-items: center;
     justify-content: center;
+    margin-top: 2px;
 }
 .footer-container img{
     width: 15px;
@@ -244,6 +254,21 @@ footer{
 .last{
     margin-top: 50px;
     color: rgba(255, 255, 255, 0.514);
+}
+.grid-container div p{
+    margin-left: -0px;
+}
+.choose-head{
+    animation: moveLeftToRight 10s linear infinite ;
+}
+@keyframes moveLeftToRight {
+   0%{
+    transform: translateX(-100%);
+   }
+   
+   100%{
+    transform: translateX(100%);
+   }
 }
 
 
@@ -330,18 +355,30 @@ footer{
     text-align: center;
     align-items: center;
     
+    
 }
 .text-container{
     text-align: center;
 }
 .icon{
-    margin: 10px auto;
-    max-width: 70%;
+   
+    max-width: 90%;
+     margin: 10px auto;
     text-align: center;
+    justify-content: center;
     /* border: #00FF88 2px solid; */
 }
+.icon img{
+    max-width: 100%; 
+    max-height: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.767);
+    padding: 10px;
+    flex-basis: 25%;
+    border-radius: 50%;
+}
 footer{
-    background-image: url(assets/footer-bg.png);
+background-size: 100% 100%;
+
 }
 .footer-container{
     display: grid;
